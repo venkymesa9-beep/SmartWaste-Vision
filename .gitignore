@@ -36,3 +36,8 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+dataset/audit_source/
+dataset/dataset_audit/*.jpg
+
+# Local dataset audit review exports
+dataset/dataset_audit/*.csv
